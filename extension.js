@@ -6,7 +6,7 @@ import { Extension } from "resource:///org/gnome/shell/extensions/extension.js";
 
 export default class MaximizeNewWindows extends Extension {
   // GNOME 49+: get_maximized() became get_maximize_flags() and maximize() now
-  // defaults to BOTH. Detect by get_maximize_flags() to support GNOME 45-50.
+  // defaults to BOTH. Detect by get_maximize_flags() to support GNOME 45-51.
   _hasNewMaximizeApi(win) {
     return typeof win.get_maximize_flags === "function";
   }

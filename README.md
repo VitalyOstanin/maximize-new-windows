@@ -36,7 +36,7 @@ Wayland.
 
 ## Compatibility
 
-GNOME Shell 45-50.
+GNOME Shell 45-51.
 
 The maximize API changed in GNOME 49 (see
 [docs/ADR/0002-gnome-49-maximize-api-change.md](docs/ADR/0002-gnome-49-maximize-api-change.md)).
